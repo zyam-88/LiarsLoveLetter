@@ -14,7 +14,7 @@
   &nbsp;·&nbsp;
   <a href="https://github.com/zyam-88/LiarsLoveLetter/releases/latest/download/LiarsLoveLetter_macOS_v1.0.0.zip"><b>⬇ Mac</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/zyam-88/LiarsLoveLetter/releases/latest/download/LiarsLoveLetter_Android_v1.0.0.apk"><b>⬇ Android</b></a>
+  <a href="https://github.com/zyam-88/LiarsLoveLetter/releases/latest/download/LiarsLoveLetter_Android_v1.0.1.apk"><b>⬇ Android</b></a>
   <br><sub>다운로드 전에 아래 <a href="#주의사항">주의사항</a>을 꼭 읽어 주세요.</sub>
 </p>
 
@@ -80,7 +80,7 @@
 |---|---|
 | **PC (Window)** | [LiarsLoveLetter_Windows_v1.0.0.zip](https://github.com/zyam-88/LiarsLoveLetter/releases/latest/download/LiarsLoveLetter_Windows_v1.0.0.zip) |
 | **PC (Mac)** | [LiarsLoveLetter_macOS_v1.0.0.zip](https://github.com/zyam-88/LiarsLoveLetter/releases/latest/download/LiarsLoveLetter_macOS_v1.0.0.zip) |
-| **Mobile (Android)** | [LiarsLoveLetter_Android_v1.0.0.apk](https://github.com/zyam-88/LiarsLoveLetter/releases/latest/download/LiarsLoveLetter_Android_v1.0.0.apk) |
+| **Mobile (Android)** | [LiarsLoveLetter_Android_v1.0.1.apk](https://github.com/zyam-88/LiarsLoveLetter/releases/latest/download/LiarsLoveLetter_Android_v1.0.1.apk) |
 
 모든 버전은 [Releases](https://github.com/zyam-88/LiarsLoveLetter/releases)에서 볼 수 있어요.
 
